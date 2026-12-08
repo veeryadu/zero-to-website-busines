@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+
+<title>Zero to Website Business | Learn 4 AI Earning Models</title>
+
+<meta name="description" content="Learn 4 practical AI business models in 30 days. Website development, AI apps, YouTube and AI company building. Daily live Zoom classes at 8 PM.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--bg:#050914;
+--card:#0d1729;
+--cyan:#00e5ff;
+--blue:#287cff;
+--white:#f5f8ff;
+--muted:#aab7ca;
+--border:#20334c;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+font-family:Inter,Arial,sans-serif;
+background:var(--bg);
+color:var(--white);
+line-height:1.7;
+overflow-x:hidden;
+}
+
+.container{
+width:90%;
+max-width:1150px;
+margin:auto;
+}
+
+a{text-decoration:none;color:inherit}
+
+header{
+position:sticky;
+top:0;
+z-index:100;
+background:#050914ee;
+backdrop-filter:blur(15px);
+border-bottom:1px solid var(--border);
+}
+
+nav{
+min-height:72px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+}
+
+.logo{
+font-size:19px;
+font-weight:900;
+letter-spacing:-1px;
+}
+
+.logo span{color:var(--cyan)}
+
+.nav-btn{
+background:var(--cyan);
+color:#00101b;
+padding:10px 17px;
+border-radius:8px;
+font-size:12px;
+font-weight:900;
+}
+
+.hero{
+padding:95px 0 75px;
+text-align:center;
+background:
+radial-gradient(ellipse at 50% 0%,#123c60 0%,transparent 65%),
+var(--bg);
+}
+
+.tag{
+display:inline-block;
+border:1px solid #00e5ff70;
+background:#00e5ff12;
+color:var(--cyan);
+padding:8px 17px;
+border-radius:40px;
+font-size:11px;
+font-weight:800;
+letter-spacing:1px;
+}
+
+h1{
+font-size:clamp(38px,7vw,76px);
+line-height:1.12;
+font-weight:900;
+letter-spacing:-3px;
+margin:27px 0;
+}
+
+.gradient{
+background:linear-gradient(90deg,#00e5ff,#658dff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
+.hero-desc{
+max-width:720px;
+margin:0 auto;
+color:var(--muted);
+font-size:16px;
+}
+
+.price{
+font-size:55px;
+font-weight:900;
+color:var(--cyan);
+margin:18px 0;
+}
+
+.btn{
+display:inline-block;
+background:linear-gradient(90deg,#00e5ff,#3184ff);
+color:#00101a;
+padding:16px 27px;
+border-radius:10px;
+font-size:14px;
+font-weight:900;
+border:none;
+cursor:pointer;
+transition:.2s;
+}
+
+.btn:hover{transform:translateY(-3px)}
+
+.small{
+font-size:12px;
+color:var(--muted);
+margin-top:15px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:14px;
+margin-top:50px;
+}
+
+.stat{
+background:#0d1b2e;
+border:1px solid var(--border);
+padding:20px 10px;
+border-radius:13px;
+}
+
+.stat strong{
+display:block;
+color:var(--cyan);
+font-size:23px;
+}
+
+.stat span{
+font-size:11px;
+color:var(--muted);
+}
+
+section{padding:80px 0}
+
+.heading{
+text-align:center;
+margin-bottom:42px;
+}
+
+.heading h2{
+font-size:clamp(27px,4vw,42px);
+font-weight:900;
+line-height:1.2;
+}
+
+.heading p{
+color:var(--muted);
+margin-top:12px;
+font-size:14px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.card{
+background:linear-gradient(145deg,#101e33,#091321);
+border:1px solid var(--border);
+padding:28px;
+border-radius:17px;
+transition:.25s;
+}
+
+.card:hover{
+border-color:var(--cyan);
+transform:translateY(-4px);
+}
+
+.week{
+font-size:11px;
+color:var(--cyan);
+font-weight:900;
+letter-spacing:1px;
+}
+
+.number{
+font-size:38px;
+font-weight:900;
+color:var(--cyan);
+margin-top:10px;
+}
+
+.card h3{
+font-size:22px;
+margin:8px 0;
+}
+
+.card p{
+font-size:13px;
+color:var(--muted);
+}
+
+.card ul{
+padding-left:19px;
+margin-top:17px;
+}
+
+.card li{
+color:#c3d0df;
+font-size:13px;
+margin:7px 0;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.feature{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:13px;
+padding:23px;
+}
+
+.feature .emoji{font-size:28px}
+
+.feature h3{
+font-size:15px;
+margin:10px 0 5px;
+}
+
+.feature p{
+font-size:12px;
+color:var(--muted);
+}
+
+.demo-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+}
+
+.demo{
+background:#101e32;
+border:1px solid var(--border);
+border-radius:10px;
+padding:20px 8px;
+text-align:center;
+}
+
+.demo strong{
+display:block;
+font-size:23px;
+color:var(--cyan);
+}
+
+.demo span{
+font-size:11px;
+color:var(--muted);
+}
+
+.live-box{
+background:linear-gradient(135deg,#102d48,#0b1424);
+border:1px solid #00e5ff60;
+border-radius:20px;
+padding:40px 25px;
+text-align:center;
+}
+
+.live-box h2{
+font-size:clamp(25px,4vw,38px);
+margin-bottom:15px;
+}
+
+.live-box p{color:var(--muted)}
+
+.live-time{
+font-size:35px;
+color:var(--cyan);
+font-weight:900;
+margin:15px 0;
+}
+
+.steps{
+max-width:750px;
+margin:auto;
+}
+
+.step{
+display:flex;
+gap:18px;
+padding:20px 0;
+border-bottom:1px solid var(--border);
+}
+
+.step b{
+color:var(--cyan);
+font-size:24px;
+}
+
+.step p{
+font-size:13px;
+color:var(--muted);
+}
+
+.enroll-box{
+max-width:650px;
+margin:auto;
+text-align:center;
+padding:42px 25px;
+border:1px solid #00e5ff70;
+border-radius:20px;
+background:linear-gradient(145deg,#102c46,#091321);
+}
+
+.enroll-box h2{font-size:30px}
+
+.faq{
+max-width:800px;
+margin:auto;
+}
+
+details{
+background:var(--card);
+border:1px solid var(--border);
+padding:19px;
+border-radius:11px;
+margin:12px 0;
+}
+
+summary{
+font-weight:700;
+cursor:pointer;
+}
+
+details p{
+color:var(--muted);
+font-size:13px;
+margin-top:12px;
+}
+
+.notice{
+background:#111d30;
+border-left:3px solid var(--cyan);
+padding:17px;
+border-radius:5px;
+color:var(--muted);
+font-size:12px;
+margin-top:25px;
+}
+
+footer{
+border-top:1px solid var(--border);
+padding:35px 0;
+text-align:center;
+color:var(--muted);
+font-size:12px;
+}
+
+footer strong{color:var(--cyan)}
+
+.mobile-cta{
+display:none;
+}
+
+@media(max-width:700px){
+
+.hero{padding:65px 0 55px}
+
+h1{letter-spacing:-1.5px}
+
+.stats{grid-template-columns:repeat(2,1fr)}
+
+.grid{grid-template-columns:1fr}
+
+.feature-grid{grid-template-columns:1fr}
+
+.demo-grid{grid-template-columns:repeat(2,1fr)}
+
+section{padding:60px 0}
+
+.card{padding:23px}
+
+.mobile-cta{
+display:block;
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+padding:12px 15px;
+background:#050914f5;
+border-top:1px solid var(--border);
+z-index:99;
+}
+
+.mobile-cta .btn{
+width:100%;
+text-align:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">ZERO <span>TO</span> BUSINESS</div>
+<a href="#enroll" class="nav-btn">JOIN NOW ₹499</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container">
+
+<div class="tag">30 DAYS LIVE PRACTICAL TRAINING</div>
+
+<h1>
+30 Days में सीखें<br>
+<span class="gradient">AI से कमाई के 4 रास्ते</span>
+</h1>
+
+<p class="hero-desc">
+AI की मदद से Professional Websites बनाना,
+Mobile Apps तैयार करना, YouTube Business चलाना
+और अपनी AI Company शुरू करना सीखें।
+एक ही Training Program में चार अलग-अलग Digital Business Models।
+</p>
+
+<div class="price">₹499</div>
+
+<a href="#enroll" class="btn">ENROLL NOW — ₹499 →</a>
+
+<p class="small">
+Daily Live Zoom · 8 PM IST · Hinglish · Mobile + Laptop
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<strong>30 Days</strong>
+<span>Complete Training</span>
+</div>
+
+<div class="stat">
+<strong>4 Models</strong>
+<span>AI Business Skills</span>
+</div>
+
+<div class="stat">
+<strong>20 Projects</strong>
+<span>Website Demos</span>
+</div>
+
+<div class="stat">
+<strong>2+ Hours</strong>
+<span>Daily Live Class</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COURSE -->
+
+<section>
+<div class="container">
+
+<div class="heading">
+<h2>One Course. <span class="gradient">Four Business Models.</span></h2>
+<p>हर सप्ताह एक नया AI Business Model सीखें।</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="week">WEEK 01 · DAY 1–7</div>
+<div class="number">01</div>
+<h3>AI Website Business</h3>
+<p>AI से Professional Websites बनाना और Clients को Website Services देना सीखें।</p>
+<ul>
+<li>AI Website Creation</li>
+<li>Business & Corporate Websites</li>
+<li>Responsive Website Design</li>
+<li>GitHub पर Website Live करना</li>
+<li>Client Finding & Pricing</li>
+<li>Website Selling Practical</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="week">WEEK 02 · DAY 8–14</div>
+<div class="number">02</div>
+<h3>AI App Development Business</h3>
+<p>AI Tools से Apps बनाना, Test करना और App Development Services देना सीखें।</p>
+<ul>
+<li>AI App Creation</li>
+<li>App UI Design</li>
+<li>App Testing</li>
+<li>Publishing Basics</li>
+<li>Client App Projects</li>
+<li>App Selling Process</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="week">WEEK 03 · DAY 15–21</div>
+<div class="number">03</div>
+<h3>AI YouTube Business</h3>
+<p>AI की मदद से YouTube Content और Channel Management सीखें।</p>
+<ul>
+<li>YouTube Channel Setup</li>
+<li>AI Script Writing</li>
+<li>AI Voice Generation</li>
+<li>Video Creation & Editing</li>
+<li>Shorts & Long Videos</li>
+<li>YouTube Monetization Rules</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="week">WEEK 04 · DAY 22–30</div>
+<div class="number">04</div>
+<h3>Build Your Own AI Company</h3>
+<p>AI Services, Automation और AI Agents के साथ अपना Business Model तैयार करना सीखें।</p>
+<ul>
+<li>AI Agency Setup</li>
+<li>AI Agents Basics</li>
+<li>Business Automation</li>
+<li>AI Service Development</li>
+<li>Client Management</li>
+<li>Business Growth Planning</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRACTICAL -->
+
+<section>
+<div class="container">
+
+<div class="heading">
+<h2>100% <span class="gradient">Practical Learning</span></h2>
+<p>सिर्फ Theory नहीं। हर Module में Demonstration और Hands-on Practice।</p>
+</div>
+
+<div class="feature-grid">
+
+<div class="feature">
+<div class="emoji">💻</div>
+<h3>Live Demonstrations</h3>
+<p>Instructor के साथ AI Tools पर वास्तविक काम करके सीखें।</p>
+</div>
+
+<div class="feature">
+<div class="emoji">🛠️</div>
+<h3>Practical Projects</h3>
+<p>हर Business Model में Projects और Assignments पर काम करें।</p>
+</div>
+
+<div class="feature">
+<div class="emoji">🎯</div>
+<h3>Client Work Skills</h3>
+<p>Portfolio, Pricing और Client Communication की Practice करें।</p>
+</div>
+
+<div class="feature">
+<div class="emoji">📱</div>
+<h3>Mobile + Laptop</h3>
+<p>दोनों Devices पर उपयोगी Tools और Workflows सीखें।</p>
+</div>
+
+<div class="feature">
+<div class="emoji">👨‍🏫</div>
+<h3>Live Doubt Solving</h3>
+<p>Live Class में अपने सवाल पूछें और समझें।</p>
+</div>
+
+<div class="feature">
+<div class="emoji">🚀</div>
+<h3>Business Planning</h3>
+<p>सीखी हुई Skills से अपना Digital Business Plan बनाएँ।</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- 20 DEMOS -->
+
+<section>
+<div class="container">
+
+<div class="heading">
+<h2>20 Ready Website Projects</h2>
+<p>तैयार Website Demonstrations के माध्यम से सीखें।</p>
+</div>
+
+<div class="demo-grid">
+<div class="demo"><strong>01</strong><span>Project Demo</span></div>
+<div class="demo"><strong>02</strong><span>Project Demo</span></div>
+<div class="demo"><strong>03</strong><span>Project Demo</span></div>
+<div class="demo"><strong>04</strong><span>Project Demo</span></div>
+<div class="demo"><strong>05</strong><span>Project Demo</span></div>
+<div class="demo"><strong>06</strong><span>Project Demo</span></div>
+<div class="demo"><strong>07</strong><span>Project Demo</span></div>
+<div class="demo"><strong>08</strong><span>Project Demo</span></div>
+<div class="demo"><strong>09</strong><span>Project Demo</span></div>
+<div class="demo"><strong>10</strong><span>Project Demo</span></div>
+<div class="demo"><strong>11</strong><span>Project Demo</span></div>
+<div class="demo"><strong>12</strong><span>Project Demo</span></div>
+<div class="demo"><strong>13</strong><span>Project Demo</span></div>
+<div class="demo"><strong>14</strong><span>Project Demo</span></div>
+<div class="demo"><strong>15</strong><span>Project Demo</span></div>
+<div class="demo"><strong>16</strong><span>Project Demo</span></div>
+<div class="demo"><strong>17</strong><span>Project Demo</span></div>
+<div class="demo"><strong>18</strong><span>Project Demo</span></div>
+<div class="demo"><strong>19</strong><span>Project Demo</span></div>
+<div class="demo"><strong>20</strong><span>Project Demo</span></div>
+</div>
+
+</div>
+</section>
+
+<!-- ZOOM -->
+
+<section>
+<div class="container">
+<div class="live-box">
+
+<div class="tag">LIVE ONLINE TRAINING</div>
+
+<h2>Learn With Us Every Day</h2>
+
+<p>रोज Live Zoom Class में सीखें, समझें और Practical करें।</p>
+
+<div class="live-time">08:00 PM IST</div>
+
+<p>
+Minimum 2 Hours Daily<br>
+30 Days Training Program<br>
+Hinglish Language
+</p>
+
+<br>
+
+<p>Live Demonstration · Practical Assignments · Doubt Solving</p>
+
+</div>
+</div>
+</section>
+
+<!-- JOURNEY -->
+
+<section>
+<div class="container">
+
+<div class="heading">
+<h2>Your 30-Day Learning Journey</h2>
+<p>चार चरणों में अपना Practical Learning Experience पूरा करें।</p>
+</div>
+
+<div class="steps">
+
+<div class="step">
+<b>01</b>
+<div>
+<strong>Days 1–7: Website Business</strong>
+<p>Websites बनाना, Publish करना और Clients को Service देना सीखें।</p>
+</div>
+</div>
+
+<div class="step">
+<b>02</b>
+<div>
+<strong>Days 8–14: App Business</strong>
+<p>AI से Apps बनाना और App Services बेचना सीखें।</p>
+</div>
+</div>
+
+<div class="step">
+<b>03</b>
+<div>
+<strong>Days 15–21: YouTube Business</strong>
+<p>AI Content Creation और YouTube Channel Management सीखें।</p>
+</div>
+</div>
+
+<div class="step">
+<b>04</b>
+<div>
+<strong>Days 22–30: AI Company</strong>
+<p>AI Services और Automation के साथ अपना Business Plan तैयार करें।</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ENROLL -->
+
+<section id="enroll">
+<div class="container">
+
+<div class="enroll-box">
+
+<div class="tag">FOUNDING BATCH</div>
+
+<h2>Start Your AI Learning Journey</h2>
+
+<p style="color:#aab7ca;margin-top:12px">
+30 Days · 4 AI Business Models · Live Practical Training
+</p>
+
+<div class="price">₹499</div>
+
+<p style="color:#aab7ca;font-size:13px;margin-bottom:23px">
+One-time course fee for the advertised training program.
+</p>
+
+<a href="YOUR_PAYMENT_LINK" class="btn">
+JOIN COURSE NOW — ₹499 →
+</a>
+
+<p class="small">
+Payment and admission confirmation will be shared after enrollment.
+</p>
+
+<div class="notice">
+WhatsApp Community invitation and class joining instructions
+will be shared after payment verification.
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section>
+<div class="container">
+
+<div class="heading">
+<h2>Frequently Asked Questions</h2>
+<p>कोर्स से जुड़े जरूरी सवालों के जवाब।</p>
+</div>
+
+<div class="faq">
+
+<details>
+<summary>क्या Beginners यह Course कर सकते हैं?</summary>
+<p>हाँ। यह Course शुरुआती लोगों के लिए बनाया गया है। Basic Mobile या Laptop Knowledge उपयोगी रहेगी।</p>
+</details>
+
+<details>
+<summary>क्या रोज Live Class होगी?</summary>
+<p>हाँ। 30 दिनों की Training में रोज रात 8 बजे Zoom Class प्रस्तावित है। प्रत्येक Class कम से कम 2 घंटे की होगी।</p>
+</details>
+
+<details>
+<summary>क्या Mobile से सीख सकते हैं?</summary>
+<p>हाँ। बहुत से काम Mobile से किए जा सकते हैं। Advanced Development के कुछ कामों के लिए Laptop बेहतर रहेगा।</p>
+</details>
+
+<details>
+<summary>क्या 30 दिनों में कमाई की Guarantee है?</summary>
+<p>नहीं। यह Skill Development Program है। वास्तविक कमाई आपकी Skills, Practice, Client Acquisition और Market Opportunities पर निर्भर करेगी।</p>
+</details>
+
+<details>
+<summary>क्या चारों रास्तों की Practical Training मिलेगी?</summary>
+<p>हाँ। चारों Modules में Live Demonstrations, Practical Exercises और Assignments शामिल होंगे।</p>
+</details>
+
+<details>
+<summary>Payment के बाद क्या मिलेगा?</summary>
+<p>Payment Verification के बाद Course Admission Confirmation और WhatsApp Community Joining Instructions दिए जाएँगे।</p>
+</details>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<strong>ZERO TO WEBSITE BUSINESS</strong>
+<p>Learn AI. Build Skills. Create Opportunities.</p>
+<p>© 2026 Zero to Website Business</p>
+<p>All Rights Reserved.</p>
+<p style="margin-top:12px">
+Course outcomes vary. No guaranteed income, clients or employment.
+</p>
+</div>
+</footer>
+
+<div class="mobile-cta">
+<a href="#enroll" class="btn">JOIN COURSE — ₹499</a>
+</div>
+
+</body>
+</html>
